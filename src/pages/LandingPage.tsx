@@ -105,7 +105,7 @@ export function LandingPage() {
 
           <nav aria-label="Primary" className="flex items-center gap-1 sm:gap-2">
             <a
-              href="https://docs-oryven.nloreee.it/"
+              href="https://docs.oryven.dpdns.org/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium text-ink-secondary transition-colors hover:bg-surface hover:text-ink"
@@ -182,7 +182,7 @@ export function LandingPage() {
                 <ArrowRight className="h-4 w-4" />
               </a>
               <a
-                href="https://docs-oryven.nloreee.it/guide/docker-deployment"
+                href="https://docs.oryven.dpdns.org/guide/docker-deployment"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-lg border border-ink/[0.14] bg-canvas-subtle px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-ink/[0.28] hover:bg-surface"
@@ -568,7 +568,7 @@ export function LandingPage() {
             </p>
             <div className="mt-5 flex flex-wrap gap-4 text-xs font-medium">
               <a
-                href="https://docs-oryven.nloreee.it/guide/docker-deployment"
+                href="https://docs.oryven.dpdns.org/guide/docker-deployment"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 text-accent transition-colors hover:text-accent-hover"
@@ -577,7 +577,7 @@ export function LandingPage() {
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
               <a
-                href="https://docs-oryven.nloreee.it/guide/configuration"
+                href="https://docs.oryven.dpdns.org/guide/configuration"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 text-ink-secondary transition-colors hover:text-ink"
@@ -633,7 +633,7 @@ export function LandingPage() {
               Demo
             </a>
             <a
-              href="https://docs-oryven.nloreee.it/"
+              href="https://docs.oryven.dpdns.org/"
               target="_blank"
               rel="noreferrer"
               className="transition-colors hover:text-ink"
