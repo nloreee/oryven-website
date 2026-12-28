@@ -11,10 +11,12 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { DEMO_MEDIA, generateDemoHeatmap } from "../data/demoData.ts";
 
-const DOCKER_SNIPPET = `git clone https://github.com/imLolloTv/oryven.git
+const DEMO_URL = "https://demo.oryven.dpdns.org";
+
+const DOCKER_SNIPPET = `git clone https://github.com/nloreee/oryven.git
 cd oryven
 cp .env.example .env
-docker compose up -d`;
+docker compose -f docker-compose.prod.yml up -d`;
 
 const FEATURED_IDS = [
   "tv-severance",
@@ -129,13 +131,15 @@ export function LandingPage() {
             >
               {lang.toUpperCase()}
             </button>
-            <Link
-              to="/demo"
+            <a
+              href={DEMO_URL}
+              target="_blank"
+              rel="noreferrer"
               className="ml-1 inline-flex items-center gap-1.5 rounded-md bg-accent px-3 py-1.5 text-xs font-semibold text-accent-ink transition-colors hover:bg-accent-hover"
             >
               <Play className="h-3 w-3 fill-current" />
               <span>{isIt ? "Demo" : "Demo"}</span>
-            </Link>
+            </a>
           </nav>
         </div>
       </header>
@@ -167,14 +171,16 @@ export function LandingPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                to="/demo"
+              <a
+                href={DEMO_URL}
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-accent-ink transition-colors hover:bg-accent-hover"
               >
                 <Play className="h-4 w-4 fill-current" />
                 <span>{isIt ? "Apri la demo interattiva" : "Open interactive demo"}</span>
                 <ArrowRight className="h-4 w-4" />
-              </Link>
+              </a>
               <a
                 href="https://docs-oryven.nloreee.it/guide/docker-deployment"
                 target="_blank"
@@ -230,13 +236,15 @@ export function LandingPage() {
                     {isIt ? "SCHEDA ARCHIVIO · DEMO" : "SCREENING LEDGER · DEMO"}
                   </span>
                 </div>
-                <Link
-                  to={`/demo/media/${activeItem.id}`}
+                <a
+                  href={DEMO_URL}
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center gap-1 font-mono text-[11px] text-accent transition-colors hover:text-accent-hover"
                 >
-                  <span>{isIt ? "Apri scheda" : "Inspect"}</span>
+                  <span>{isIt ? "Apri demo" : "Try live"}</span>
                   <ArrowUpRight className="h-3 w-3" />
-                </Link>
+                </a>
               </div>
 
               {/* Active Screening Card */}
@@ -616,9 +624,14 @@ export function LandingPage() {
             <span>AGPL-3.0 Core · Apache-2.0 Plugin SDK</span>
           </div>
           <div className="flex items-center gap-5">
-            <Link to="/demo" className="transition-colors hover:text-ink">
+            <a
+              href={DEMO_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="transition-colors hover:text-ink"
+            >
               Demo
-            </Link>
+            </a>
             <a
               href="https://docs-oryven.nloreee.it/"
               target="_blank"
