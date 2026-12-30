@@ -4,6 +4,7 @@ import {
   BookOpen,
   Check,
   Copy,
+  Film,
   Github,
   Play,
 } from "lucide-react";
@@ -12,6 +13,7 @@ import { Link } from "react-router-dom";
 import { DEMO_MEDIA, generateDemoHeatmap } from "../data/demoData.ts";
 
 const DEMO_URL = "https://demo.oryven.dpdns.org";
+const TRAILER_URL = "https://youtu.be/keE1VD0-3TY";
 
 const DOCKER_SNIPPET = `git clone https://github.com/nloreee/oryven.git
 cd oryven
@@ -170,22 +172,32 @@ export function LandingPage() {
                 : "Oryven is a self-hosted archive for movies, TV shows, and anime. Track episodes, rewatches, watch dates, and yearly statistics on your own PostgreSQL instance, with zero cloud dependency."}
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-8 flex flex-wrap items-center gap-2.5">
               <a
                 href={DEMO_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-accent-ink transition-colors hover:bg-accent-hover"
+                className="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-accent-ink transition-colors hover:bg-accent-hover"
               >
                 <Play className="h-4 w-4 fill-current" />
                 <span>{isIt ? "Apri la demo interattiva" : "Open interactive demo"}</span>
                 <ArrowRight className="h-4 w-4" />
               </a>
               <a
+                href={TRAILER_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-ink/[0.14] bg-canvas-subtle px-3.5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-accent/50 hover:bg-surface"
+              >
+                <Film className="h-4 w-4 text-accent" />
+                <span>{isIt ? "Guarda il trailer" : "Watch trailer"}</span>
+                <ArrowUpRight className="h-3.5 w-3.5 text-ink-muted" />
+              </a>
+              <a
                 href="https://docs.oryven.dpdns.org/guide/docker-deployment"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-ink/[0.14] bg-canvas-subtle px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-ink/[0.28] hover:bg-surface"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-ink/[0.14] bg-canvas-subtle px-3.5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-ink/[0.28] hover:bg-surface"
               >
                 <span>{isIt ? "Installa con Docker" : "Deploy with Docker"}</span>
                 <ArrowUpRight className="h-4 w-4 text-ink-muted" />
